@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevPortfolio | Creative Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <nav class="fixed w-full bg-white/80 backdrop-blur-md shadow-sm z-50">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <span class="text-2xl font-bold bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
+                PORTFOLIO.
+            </span>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#home" class="hover:text-blue-600 transition">Home</a>
+                <a href="#projects" class="hover:text-blue-600 transition">Projects</a>
+                <a href="#contact" class="hover:text-blue-600 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="pt-32 pb-20 px-6">
+        <div class="max-w-6xl mx-auto text-center">
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6">Building Digital <span class="text-blue-600">Experiences.</span></h1>
+            <p class="text-xl text-slate-600 mb-10 max-w-2xl mx-auto">
+                I'm a frontend developer specializing in clean, responsive, and user-friendly web applications.
+            </p>
+            <a href="#projects" class="bg-slate-900 text-white px-8 py-3 rounded-full font-semibold hover:bg-slate-800 transition">View My Work</a>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 bg-white px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center">Featured Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="group border rounded-2xl overflow-hidden hover:shadow-xl transition">
+                    <div class="h-48 bg-slate-200 flex items-center justify-center">
+                        <span class="text-slate-400 font-medium">Project Preview</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">E-Commerce UI</h3>
+                        <p class="text-slate-600 text-sm mb-4">A modern shopping experience built with React and Tailwind.</p>
+                        <span class="text-blue-600 font-semibold text-sm cursor-pointer hover:underline">View Project →</span>
+                    </div>
+                </div>
+                <div class="group border rounded-2xl overflow-hidden hover:shadow-xl transition">
+                    <div class="h-48 bg-slate-200 flex items-center justify-center">
+                        <span class="text-slate-400 font-medium">Project Preview</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Weather App</h3>
+                        <p class="text-slate-600 text-sm mb-4">Real-time weather tracking using OpenWeather API integration.</p>
+                        <span class="text-blue-600 font-semibold text-sm cursor-pointer hover:underline">View Project →</span>
+                    </div>
+                </div>
+                <div class="group border rounded-2xl overflow-hidden hover:shadow-xl transition">
+                    <div class="h-48 bg-slate-200 flex items-center justify-center">
+                        <span class="text-slate-400 font-medium">Project Preview</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Task Manager</h3>
+                        <p class="text-slate-600 text-sm mb-4">A productivity tool designed for agile teams and individuals.</p>
+                        <span class="text-blue-600 font-semibold text-sm cursor-pointer hover:underline">View Project →</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 px-6">
+        <div class="max-w-xl mx-auto bg-white p-8 rounded-3xl shadow-lg border">
+            <h2 class="text-3xl font-bold mb-6 text-center">Get in Touch</h2>
+            <form id="portfolioForm" novalidate>
+                <div class="mb-4">
+                    <label class="block text-sm font-bold mb-2">Full Name</label>
+                    <input type="text" id="userName" class="w-full px-4 py-3 rounded-lg border focus:ring-2 focus:ring-blue-500 outline-none transition" placeholder="John Doe">
+                    <p id="nameError" class="text-red-500 text-xs mt-1 hidden">Please enter at least 3 characters.</p>
+                </div>
+                <div class="mb-4">
+                    <label class="block text-sm font-bold mb-2">Email Address</label>
+                    <input type="email" id="userEmail" class="w-full px-4 py-3 rounded-lg border focus:ring-2 focus:ring-blue-500 outline-none transition" placeholder="hello@example.com">
+                    <p id="emailError" class="text-red-500 text-xs mt-1 hidden">Please enter a valid email address.</p>
+                </div>
+                <div class="mb-6">
+                    <label class="block text-sm font-bold mb-2">Message</label>
+                    <textarea id="userMessage" rows="4" class="w-full px-4 py-3 rounded-lg border focus:ring-2 focus:ring-blue-500 outline-none transition" placeholder="How can I help you?"></textarea>
+                    <p id="messageError" class="text-red-500 text-xs mt-1 hidden">Message cannot be empty.</p>
+                </div>
+                <button type="submit" class="w-full bg-blue-600 text-white font-bold py-3 rounded-lg hover:bg-blue-700 transition transform active:scale-95">
+                    Send Message
+                </button>
+            </form>
+            <div id="successMessage" class="mt-4 p-4 bg-green-100 text-green-700 rounded-lg hidden text-center font-medium">
+                Message Sent! I'll get back to you soon.
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 border-t text-center text-slate-500 text-sm">
+        &copy; 2024 Your Portfolio. Built with HTML & Tailwind.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
